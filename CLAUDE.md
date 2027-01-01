@@ -39,7 +39,7 @@ Homepage markup lives in `src/pages/index.astro`; behavior lives in `public/asse
 - `assets/img/wahyu-neutral.jpg` — same photo with the red backdrop keyed to light gray; currently unused
 - `assets/img/og.png` — 1200×630 share image (name, role, headline on paper background) used by OG/Twitter tags on every page
 - `assets/img/favicon.svg` — "W" monogram favicon; `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png` are rasterized from it with `rsvg-convert`
-- `assets/pdf/cv.pdf` — resume; linked with cache-bust query (`?v=YYYY-MM`) and `download="Wahyu_Akbar_Wibowo_CV.pdf"`. When replacing the PDF, bump the `?v=` in the `cv` const in `index.astro` frontmatter and `CV_URL` in `main.js`, plus the "Terakhir diperbarui" label
+- `assets/pdf/cv.pdf` — resume; generated from `cv/cv.html` (edit that, then print it to PDF with headless Chrome `--no-pdf-header-footer --print-to-pdf`); keep it single-column with standard headings for ATS; linked with cache-bust query (`?v=YYYY-MM`) and `download="Wahyu_Akbar_Wibowo_CV.pdf"`. When replacing the PDF, bump the `?v=` in the `cv` const in `index.astro` frontmatter and `CV_URL` in `main.js`, plus the "Terakhir diperbarui" label
 
 ## Deployment
 
