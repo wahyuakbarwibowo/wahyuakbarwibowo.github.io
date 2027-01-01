@@ -5,41 +5,41 @@ import '../styles/global.css';
 const articleDate = (date) => new Date(date).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const projects = [
-    { title: 'OSS RBA — Online Single Submission', client: 'BKPM', sector: 'Pemerintahan', period: '2022 — 2025', url: 'https://oss.go.id',
-      scope: 'Portal perizinan berusaha nasional. API integrasi Kementerian/Lembaga/Daerah, produk hukum digital, common service, dan monitoring service.',
-      stack: 'Node.js · Rust · PostgreSQL · MongoDB · RabbitMQ · Redis' },
-    { title: 'Finpay Billing Core', client: 'Finpay', sector: 'Fintech', url: 'https://hub.finpay.id/docs/finpay-billing/billing-payment',
+    { title: 'Finpay Billing Core', client: 'Finpay', url: 'https://hub.finpay.id/docs/finpay-billing/billing-payment',
       scope: 'API switching untuk manajemen channel dan transaksi pembayaran tagihan yang diteruskan ke biller.',
       stack: 'Go · MongoDB · Redis' },
-    { title: 'MyPertamina Subsidi Tepat LPG', client: 'Pertamina', sector: 'Energi', url: 'https://subsiditepatlpg.mypertamina.id/merchant',
+    { title: 'MyPertamina Subsidi Tepat LPG', client: 'Pertamina', url: 'https://subsiditepatlpg.mypertamina.id/merchant',
       scope: 'Enkripsi database, hashing, dan optimasi performa backend untuk transaksi subsidi merchant skala nasional.',
       stack: 'Go · Node.js · Kafka · MySQL' },
-    { title: 'Tepi Bojonegoro Marketplace', client: 'Tepi Bojonegoro', sector: 'E-commerce', url: 'https://tepibojonegoro.com',
+    { title: 'Tepi Bojonegoro Marketplace', client: 'Tepi Bojonegoro', url: 'https://tepibojonegoro.com',
       scope: 'Platform e-commerce fullstack dengan integrasi payment gateway dan manajemen produk.',
       stack: 'Go (Echo) · Express · Next.js · PostgreSQL · Redis' },
-    { title: 'Ase Logistik CMS', client: 'Antar Samudera Express', sector: 'Logistik', url: 'https://aselogistik.id/',
+    { title: 'OSS RBA — Online Single Submission', client: 'BKPM', period: '2022 — 2025', url: 'https://oss.go.id',
+      scope: 'Portal perizinan berusaha. API integrasi antar sistem, common service, dan monitoring service.',
+      stack: 'Node.js · Rust · PostgreSQL · MongoDB · RabbitMQ · Redis' },
+    { title: 'Ase Logistik CMS', client: 'Antar Samudera Express', url: 'https://aselogistik.id/',
       scope: 'Fitur CMS untuk operasional pengiriman beserta peningkatan performanya.',
       stack: 'Laravel · MySQL' },
-    { title: 'Progress+', client: 'Cipta Progresa Usaha', sector: 'Konstruksi', url: 'https://ciptaprogresa.com/progress',
+    { title: 'Progress+', client: 'Cipta Progresa Usaha', url: 'https://ciptaprogresa.com/progress',
       scope: 'Fitur CMS untuk monitoring progres proyek konstruksi.',
       stack: 'Laravel · MySQL' },
 ];
 
 const extraProjects = [
-    { title: 'Pertamina Informs', client: 'Pertamina', sector: 'Mobile backend', url: 'https://play.google.com/store/apps/details?id=com.pertamina.informs&hl=in&gl=US',
+    { title: 'Pertamina Informs', client: 'Pertamina', url: 'https://play.google.com/store/apps/details?id=com.pertamina.informs&hl=in&gl=US',
       scope: 'Wrapping API dashboard untuk aplikasi mobile Pertamina dan layanan notifikasi.',
       stack: 'Node.js · Kafka · MySQL · Firebase' },
-    { title: 'Pijar Sekolah', client: 'Telkom Indonesia', sector: 'Edutech', url: 'https://pijarsekolah.id',
+    { title: 'Pijar Sekolah', client: 'Telkom Indonesia', url: 'https://pijarsekolah.id',
       scope: 'API manajemen user dashboard dan layanan pelaporan data pendidikan.',
       stack: 'Node.js · React' },
-    { title: 'Yakes Telkom CMS', client: 'Yakes Telkom', sector: 'Kesehatan',
+    { title: 'Yakes Telkom CMS', client: 'Yakes Telkom',
       scope: 'CMS kustom berbasis CodeIgniter dengan multi-user dan role-based access control.',
       stack: 'PHP (CodeIgniter) · MySQL' },
 ];
 
 const nav = [['#about', 'Tentang'], ['#experience', 'Pengalaman'], ['#portfolio', 'Proyek'], ['/layanan', 'Layanan'], ['#articles', 'Tulisan']];
 const cv = './assets/pdf/cv.pdf?v=2026-02';
-const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid-cols-[200px_1fr] md:py-20';
+const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid-cols-[160px_1fr] md:py-20';
 ---
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
@@ -47,8 +47,8 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wahyu Akbar Wibowo | Fullstack Developer</title>
-    <meta name="description" content="Wahyu Akbar Wibowo — Fullstack Developer. Golang, Node.js, Rust, React/Next.js, dan PostgreSQL. Membangun sistem backend dan aplikasi web untuk pemerintahan, fintech, dan enterprise.">
+    <title>Wahyu Akbar Wibowo | Software Engineer</title>
+    <meta name="description" content="Wahyu Akbar Wibowo — Software Engineer. Golang, Node.js, Rust, React/Next.js, dan PostgreSQL. Membangun sistem backend dan aplikasi web.">
     <meta name="author" content="Wahyu Akbar Wibowo">
     <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
@@ -60,8 +60,8 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Wahyu Akbar Wibowo",
-        "jobTitle": "Fullstack Developer",
-        "description": "Fullstack Developer — Golang, Node.js, Rust, React/Next.js, PostgreSQL. Membangun sistem backend dan aplikasi web untuk pemerintahan, fintech, dan enterprise.",
+        "jobTitle": "Software Engineer",
+        "description": "Software Engineer — Golang, Node.js, Rust, React/Next.js, PostgreSQL. Membangun sistem backend dan aplikasi web.",
         "url": "https://wahyuakbarwibowo.github.io",
         "image": "https://wahyuakbarwibowo.github.io/assets/img/wahyu.jpg",
         "email": "mailto:wahyuakbar.work@gmail.com",
@@ -75,14 +75,14 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
     <link rel="canonical" href="https://wahyuakbarwibowo.github.io">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://wahyuakbarwibowo.github.io">
-    <meta property="og:title" content="Wahyu Akbar Wibowo | Fullstack Developer">
-    <meta property="og:description" content="Fullstack Developer. Golang, Node.js, Rust, React/Next.js, PostgreSQL. Sistem backend dan aplikasi web untuk pemerintahan, fintech, dan enterprise.">
+    <meta property="og:title" content="Wahyu Akbar Wibowo | Software Engineer">
+    <meta property="og:description" content="Software Engineer. Golang, Node.js, Rust, React/Next.js, PostgreSQL. Membangun sistem backend dan aplikasi web.">
     <meta property="og:image" content="https://wahyuakbarwibowo.github.io/assets/img/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Wahyu Akbar Wibowo | Fullstack Developer">
-    <meta name="twitter:description" content="Fullstack Developer — Go, Node.js, Rust, PostgreSQL.">
+    <meta name="twitter:title" content="Wahyu Akbar Wibowo | Software Engineer">
+    <meta name="twitter:description" content="Software Engineer — Go, Node.js, Rust, PostgreSQL.">
     <meta name="twitter:image" content="https://wahyuakbarwibowo.github.io/assets/img/og.png">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -112,7 +112,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
     <a href="#main-content" class="skip-link">Langsung ke konten</a>
     <!-- Navbar -->
     <nav class="sticky top-0 z-40 border-b border-line bg-paper/70 backdrop-blur-md" role="navigation" aria-label="Menu utama">
-        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+        <div class="mx-auto flex h-16 max-w-4xl items-center justify-between px-6">
             <a href="#" class="font-medium tracking-tight">Wahyu Akbar Wibowo</a>
 
             <div class="hidden items-center gap-7 text-sm lg:flex">
@@ -137,7 +137,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
         </div>
 
         <div class="hidden border-t border-line lg:hidden" id="mobile-menu">
-            <div class="mx-auto flex max-w-6xl flex-col px-6 py-4 text-lg">
+            <div class="mx-auto flex max-w-4xl flex-col px-6 py-4 text-lg">
                 {nav.map(([href, label]) => <a href={href} class="py-2">{label}</a>)}
                 <a href="#contact" class="py-2">Kontak</a>
                 <div class="mt-3 flex items-center justify-between border-t border-line pt-4 text-sm text-mute">
@@ -156,18 +156,20 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
         </div>
     </nav>
 
-    <main id="main-content" tabindex="-1" class="mx-auto max-w-6xl px-6">
+    <main id="main-content" tabindex="-1" class="mx-auto max-w-4xl px-6">
 
         <!-- Hero -->
-        <header class="fade grid items-center gap-10 py-16 md:grid-cols-[1fr_240px] md:py-24 lg:grid-cols-[1fr_280px] lg:gap-20">
+        <header class="fade max-w-3xl py-20 md:py-32">
             <div>
-                <p class="text-sm text-mute">Fullstack Developer · Bojonegoro, Indonesia</p>
+                <img src="./assets/img/wahyu.jpg" alt="Foto Wahyu Akbar Wibowo" width="144" height="144" fetchpriority="high"
+                    class="mb-8 h-36 w-36 rounded-full object-cover">
+                <p class="text-sm text-mute">Wahyu Akbar Wibowo · Bojonegoro, Indonesia</p>
                 <h1 class="mt-5 text-[clamp(2.1rem,1.3rem+2.6vw,3.5rem)] font-medium leading-[1.08] tracking-tight">
-                    Backend dan aplikasi web <span class="text-mute">untuk pemerintahan, fintech, dan energi.</span>
+                    Software engineer <span class="text-mute">untuk backend dan aplikasi web.</span>
                 </h1>
                 <p class="mt-6 max-w-xl text-lg leading-relaxed text-mute">
-                    Sejak 2020 merancang API, database, dan integrasi layanan dengan Go, Node.js, Rust, dan PostgreSQL —
-                    termasuk OSS RBA (BKPM), Finpay Billing, dan MyPertamina Subsidi Tepat LPG.
+                    Sejak 2020 merancang API, database, dan integrasi layanan dengan Go, Node.js, Rust, dan PostgreSQL,
+                    dari sistem pembayaran sampai e-commerce.
                 </p>
                 <div class="mt-8 flex flex-wrap items-center gap-3">
                     <a href="#contact" class="btn btn-primary">Hubungi saya</a>
@@ -178,21 +180,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
                     <a href="https://www.linkedin.com/in/wahyu-akbar-wibowo" target="_blank" rel="noopener noreferrer" class="u">LinkedIn</a>
                 </div>
             </div>
-            <figure class="order-first w-32 md:order-none md:w-full">
-                <img src="./assets/img/wahyu-neutral.jpg" alt="Foto Wahyu Akbar Wibowo" width="640" height="611" fetchpriority="high"
-                    class="aspect-[4/5] w-full rounded-xl border border-line object-cover object-top">
-            </figure>
         </header>
-
-        <dl class="grid grid-cols-2 border-y border-line md:grid-cols-4">
-            <div class="border-line py-6 pr-4 md:border-r"><dt class="label">Pengalaman</dt><dd class="mt-2 text-3xl font-medium tracking-tight">5+ tahun</dd></div>
-            <div class="border-line py-6 pl-4 md:border-r md:px-6"><dt class="label">Proyek dirilis</dt><dd class="mt-2 text-3xl font-medium tracking-tight">{projects.length + extraProjects.length}</dd></div>
-            <div class="border-t border-line py-6 pr-4 md:border-r md:border-t-0 md:px-6"><dt class="label">Sektor</dt><dd class="mt-2 text-3xl font-medium tracking-tight">Gov · Fin · Energi</dd></div>
-            <div class="border-t border-line py-6 pl-4 md:border-t-0 md:px-6"><dt class="label">Pendidikan</dt><dd class="mt-2 text-3xl font-medium tracking-tight">S1, IPK 3.8</dd></div>
-        </dl>
-        <p class="label py-6 leading-relaxed">
-            Pernah terlibat di proyek untuk&nbsp;&nbsp;<span class="text-ink">BKPM · Finpay · Pertamina · Telkom Indonesia · Antar Samudera Express</span>
-        </p>
 
         <!-- About -->
         <section id="about" class={sectionClass}>
@@ -203,7 +191,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
                     Untuk sisi antarmuka saya mengerjakan React dan Next.js.
                 </p>
                 <p class="text-mute">
-                    Terbiasa bekerja di sistem yang melibatkan banyak pihak — Kementerian, Lembaga, Daerah, biller, dan vendor —
+                    Terbiasa bekerja di sistem yang melibatkan banyak tim dan layanan pihak ketiga,
                     di mana kontrak API yang jelas, audit trail, dan dokumentasi sama pentingnya dengan kode.
                 </p>
             </div>
@@ -226,7 +214,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
                         <h3 class="font-medium">Back End Developer <span class="font-normal text-mute">· PT Padepokan Tujuh Sembilan</span></h3>
                         <ul class="mt-2 list-disc space-y-1 pl-5 text-mute marker:text-line">
                             <li>Mengembangkan RESTful API OSS RBA dengan Node.js/Express dan Rust (Actix Web).</li>
-                            <li>Merancang modul, struktur data, dan query PostgreSQL untuk integrasi Kementerian, Lembaga, dan Daerah.</li>
+                            <li>Merancang modul, struktur data, dan query PostgreSQL untuk integrasi antar sistem.</li>
                             <li>Meningkatkan monitoring service dan common service.</li>
                         </ul>
                     </div>
@@ -236,7 +224,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
                     <div>
                         <h3 class="font-medium">Full Stack Developer <span class="font-normal text-mute">· PT Skyrain Studio Indonesia</span></h3>
                         <ul class="mt-2 list-disc space-y-1 pl-5 text-mute marker:text-line">
-                            <li>Membangun dan memelihara aplikasi web untuk klien pemerintahan (BKPM), fintech (Finpay), energi (Pertamina), edutech, dan e-commerce.</li>
+                            <li>Membangun dan memelihara aplikasi web untuk klien di bidang fintech, energi, edutech, logistik, dan e-commerce.</li>
                             <li>Sejak 2022 mengembangkan API integrasi dan layanan pendukung OSS RBA (BKPM).</li>
                             <li>Mengimplementasikan keamanan API: enkripsi data, hashing, dan kontrol akses berbasis peran.</li>
                             <li>Berkolaborasi dengan tim UI/UX, mengintegrasikan Kafka dan payment gateway.</li>
@@ -264,20 +252,14 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
             <div>
                 <ul id="project-list" class="divide-y divide-line border-y border-line">
                     {[...projects, ...extraProjects].map((p, i) => {
-                        const cls = 'group grid gap-x-6 gap-y-3 py-7 sm:grid-cols-[48px_1fr]';
+                        const cls = 'group block py-6';
                         const body = <>
-                            <p class="label pt-1">{String(i + 1).padStart(2, '0')}</p>
-                            <div>
-                                <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                                    <h3 class="text-lg font-medium group-hover:text-accent">{p.title} {p.url && <span class="font-normal text-mute" aria-hidden="true">↗</span>}</h3>
-                                    <p class="label">{p.sector}{p.period && ` · ${p.period}`}</p>
-                                </div>
-                                <dl class="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-[90px_1fr]">
-                                    <dt class="label pt-0.5">Klien</dt><dd>{p.client}</dd>
-                                    <dt class="label pt-0.5">Lingkup</dt><dd class="text-mute">{p.scope}</dd>
-                                    <dt class="label pt-0.5">Stack</dt><dd class="font-mono text-xs leading-6 text-mute">{p.stack}</dd>
-                                </dl>
+                            <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                                <h3 class="text-lg font-medium group-hover:text-accent">{p.title} {p.url && <span class="font-normal text-mute" aria-hidden="true">↗</span>}</h3>
+                                <p class="label">{p.client}{p.period && ` · ${p.period}`}</p>
                             </div>
+                            <p class="mt-2 text-mute">{p.scope}</p>
+                            <p class="mt-2 font-mono text-xs leading-6 text-mute">{p.stack}</p>
                         </>;
                         // Projects past the first list stay hidden until toggleProjects() reveals them
                         const extra = i >= projects.length;
@@ -320,7 +302,7 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
             <h2 class="text-xl font-medium tracking-tight">Layanan</h2>
             <div>
                 <p class="max-w-3xl text-lg leading-relaxed">
-                    Menerima proyek untuk bisnis dan instansi: website, aplikasi web fullstack, backend API &amp; integrasi, serta maintenance.
+                    Menerima proyek untuk bisnis dan perorangan: website, aplikasi web fullstack, backend API &amp; integrasi, serta maintenance.
                     <span class="text-mute">Ruang lingkup tertulis, demo mingguan, dan garansi bug 30 hari setelah rilis.</span>
                 </p>
                 <div class="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
@@ -365,10 +347,10 @@ const sectionClass = 'grid gap-6 border-t border-line py-16 scroll-mt-16 md:grid
 
     <!-- Footer -->
     <footer class="border-t border-line">
-        <div class="mx-auto grid max-w-6xl gap-6 px-6 py-10 text-sm text-mute md:grid-cols-[1fr_auto] md:items-end">
+        <div class="mx-auto grid max-w-4xl gap-6 px-6 py-10 text-sm text-mute md:grid-cols-[1fr_auto] md:items-end">
             <div>
                 <p class="font-medium text-ink">Wahyu Akbar Wibowo</p>
-                <p class="mt-1">Fullstack Developer · Bojonegoro, Indonesia</p>
+                <p class="mt-1">Software Engineer · Bojonegoro, Indonesia</p>
             </div>
             <p>&copy; <span id="year"></span> Wahyu Akbar Wibowo</p>
         </div>
