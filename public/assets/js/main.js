@@ -39,7 +39,7 @@ copyBtn.addEventListener('click', async () => {
 // CV modal
 const cvModal = document.getElementById('cv-modal');
 const cvFrame = document.getElementById('cv-frame');
-const CV_URL = './assets/pdf/cv.pdf?v=2027-01';
+const CV_URL = './assets/pdf/cv.pdf?v=2027-01a';
 
 function openCvModal() {
     // Load the PDF only on first open so it never blocks initial page load
